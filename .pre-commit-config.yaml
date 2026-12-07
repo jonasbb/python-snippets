@@ -35,13 +35,13 @@ repos:
       - id: isort
         args: ["--profile=black"]
   - repo: https://github.com/psf/black-pre-commit-mirror
-    rev: 26.10.1
+    rev: 26.12.0
     hooks:
       - id: black
         language_version: python3
         args: ["--target-version", "py310"]
   - repo: https://github.com/crate-ci/typos
-    rev: v1.52.2
+    rev: v1.53.0
     hooks:
       - id: typos
   - repo: https://github.com/python-jsonschema/check-jsonschema
